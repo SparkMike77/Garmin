@@ -1,5 +1,7 @@
 # Garmin Venu 2 — Watchface + Home Assistant Control App
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z3Z12C0H1I)
+
 Two Connect IQ projects for the Garmin Venu 2:
 
 - **WatchFace/** — 24-hour clock face with heart rate, steps, stairs, weather,
